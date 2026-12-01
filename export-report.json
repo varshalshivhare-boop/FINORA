@@ -1,0 +1,13 @@
+{
+  "source": "https://yummy-english-254483-4f4d9b252.framer.app/",
+  "platform": "framer",
+  "captureMode": "html-with-runtime",
+  "generatedAt": "2026-12-01T08:44:12.638Z",
+  "assets": 80,
+  "failedAssets": [],
+  "subpages": 0,
+  "visualValidation": "not-run",
+  "limitations": [
+    "Server-side accounts, payments, search and form processing are not exported."
+  ]
+}

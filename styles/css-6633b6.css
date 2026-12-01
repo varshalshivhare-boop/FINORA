@@ -1,0 +1,48 @@
+/* Switzer */
+@font-face {
+  font-family: 'Switzer';
+  src: url("../assets/fonts/6IN5WOLRCYP4G4MOCOHOMXNON6Q7MDAR.woff2") format('woff2'),
+       url("../assets/fonts/6IN5WOLRCYP4G4MOCOHOMXNON6Q7MDAR.woff") format('woff'),
+       url("../assets/fonts/6IN5WOLRCYP4G4MOCOHOMXNON6Q7MDAR.ttf") format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url("../assets/fonts/O34WRFYO7JNWEBBA2LRV2XYRUSYXYDKH.woff2") format('woff2'),
+       url("../assets/fonts/O34WRFYO7JNWEBBA2LRV2XYRUSYXYDKH.woff") format('woff'),
+       url("../assets/fonts/O34WRFYO7JNWEBBA2LRV2XYRUSYXYDKH.ttf") format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url("../assets/fonts/6XPIMU23OJVRY676OG5YVJMWEHWICATX.woff2") format('woff2'),
+       url("../assets/fonts/6XPIMU23OJVRY676OG5YVJMWEHWICATX.woff") format('woff'),
+       url("../assets/fonts/6XPIMU23OJVRY676OG5YVJMWEHWICATX.ttf") format('truetype');
+  font-weight: 500;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url("../assets/fonts/C6VLICDGQWYKV6YT65TM5G3OVN4AOZBN.woff2") format('woff2'),
+       url("../assets/fonts/C6VLICDGQWYKV6YT65TM5G3OVN4AOZBN.woff") format('woff'),
+       url("../assets/fonts/C6VLICDGQWYKV6YT65TM5G3OVN4AOZBN.ttf") format('truetype');
+  font-weight: 500;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url("../assets/fonts/YS3VPNVO4B3TOJMEXDGFZQ4TLZGGSRZC.woff2") format('woff2'),
+       url("../assets/fonts/YS3VPNVO4B3TOJMEXDGFZQ4TLZGGSRZC.woff") format('woff'),
+       url("../assets/fonts/YS3VPNVO4B3TOJMEXDGFZQ4TLZGGSRZC.ttf") format('truetype');
+  font-weight: 600;
+  font-display: swap;
+  font-style: normal;
+}
+
+
